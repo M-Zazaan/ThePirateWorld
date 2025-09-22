@@ -1,0 +1,43 @@
+input{
+	width: 500px;
+	height: 35px;
+	border: 1px solid green;
+	border-radius: 5px;
+	background-color: white;
+	color: green;
+}
+#addbtn{
+	width: 100px;
+	height: 35px;
+	border: 1px solid green;
+	border-radius: 5px;	
+	background-color: white;
+	color: green;
+	font-size: 20px;
+}
+#cancelbtn{
+	width: 100px;
+	height: 35px;
+	border: 1px solid red;
+	border-radius: 5px;
+	background-color: white;
+	color: red;
+	font-size: 20px;
+}
+#addbtn:hover{
+	background-color: green;
+	color: white;
+}
+#cancelbtn:hover{
+	background-color: red;
+	color: white;
+}
+#desc{
+	width: 500px;
+	height: 100px;
+	border: 1px solid green;
+	border-radius: 5px;
+}
+#addwebsite{
+	font-family: sans-serif;
+}
